@@ -127,3 +127,4 @@ Any changes will be published on this page, and the "Last updated" date will be 
 If you have questions about this Privacy Policy, MyCycle's privacy practices, or need support, please contact:
 
 **bingoappsbingo@icloud.com**
+

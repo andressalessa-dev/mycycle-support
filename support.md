@@ -1,4 +1,4 @@
-# MyCycle Support
+# Fluya (formerly MyCycle) Support
 
 Need help with MyCycle or want to share feedback?
 

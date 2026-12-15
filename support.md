@@ -1,6 +1,6 @@
 # Fluya (formerly MyCycle) Support
 
-Need help with MyCycle or want to share feedback?
+Need help with Fluya (formerly MyCycle) or want to share feedback?
 
 We're happy to hear from you.
 
@@ -12,6 +12,6 @@ When contacting us about an issue, please include a brief description of what ha
 
 ## Privacy
 
-MyCycle is designed with privacy in mind.
+Fluya is designed with privacy in mind.
 
-For information about how MyCycle handles data, please see our [Privacy Policy](privacy.md).
+For information about how Fluya handles data, please see our [Privacy Policy](privacy.md).

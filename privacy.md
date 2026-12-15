@@ -25,7 +25,7 @@ This information is used to provide MyCycle's cycle tracking, history, predictio
 
 This information is stored locally on your device.
 
-MyCycle does not require an account to use these features, and the content you enter is not sent to MyCycle's servers or to our analytics or crash reporting services.
+MyCycle does not require an account to use these features, and the content you enter is not sent to our servers or to our crash reporting services.
 
 ## Analytics
 
@@ -40,9 +40,9 @@ These services may process technical and usage information such as:
 - Analytics identifiers provided by Firebase and Amplitude
 - Approximate location (country and city), estimated from your IP address
 
-This analytics information is separate from the menstrual and health information you enter into MyCycle.
+Usage events never include your period dates, flow, symptoms or personal notes.
 
-MyCycle does not send your period dates, cycle history, flow information, symptoms, or personal notes to Firebase Analytics or Amplitude.
+Fluya (formerly MyCycle) stores your cycle logs, including period dates, flow, symptoms and personal notes, only on your device. We never send them to our servers, Firebase Analytics or Amplitude. To understand how the app is used, we collect anonymous usage events. In iOS versions before 1.16 and in the Android app, some of these events may include limited signals, such as whether a saved day was marked as a period day, how many period days were logged at once, which cycle reminder you opened, or your yes or no answer to a period reminder. From iOS version 1.16, these signals are no longer collected.
 
 MyCycle does not use these services to read or analyze the personal information you enter into the app.
 

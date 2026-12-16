@@ -1,8 +1,8 @@
 # MyCycle Privacy Policy
 
-**Last updated: November 25, 2026**
+**Last updated: December 16, 2026**
 
-This Privacy Policy applies to the MyCycle app on iOS and Android.
+This Privacy Policy applies to the MyCycle app.
 
 Your privacy is a core part of how MyCycle is designed.
 
@@ -42,11 +42,11 @@ These services may process technical and usage information such as:
 
 Usage events never include your period dates, flow, symptoms or personal notes.
 
-Fluya (formerly MyCycle) stores your cycle logs, including period dates, flow, symptoms and personal notes, only on your device. We never send them to our servers, Firebase Analytics or Amplitude. To understand how the app is used, we collect anonymous usage events. In iOS versions before 1.16 and in the Android app, some of these events may include limited signals, such as whether a saved day was marked as a period day, how many period days were logged at once, which cycle reminder you opened, or your yes or no answer to a period reminder. From iOS version 1.16, these signals are no longer collected.
+MyCycle stores your cycle logs, including period dates, flow, symptoms and personal notes, only on your device. We never send them to our servers, Firebase Analytics or Amplitude. To understand how the app is used, we collect anonymous usage events. Some of these events may include limited signals, such as whether a saved day was marked as a period day, how many period days were logged at once, which cycle reminder you opened, or your yes or no answer to a period reminder.
 
 MyCycle does not use these services to read or analyze the personal information you enter into the app.
 
-Analytics information is not used by MyCycle for advertising. On Android, MyCycle does not collect the device advertising ID.
+Analytics information is not used by MyCycle for advertising. MyCycle does not collect the device advertising ID.
 
 ## Crash Reports
 
@@ -127,4 +127,3 @@ Any changes will be published on this page, and the "Last updated" date will be 
 If you have questions about this Privacy Policy, MyCycle's privacy practices, or need support, please contact:
 
 **bingoappsbingo@icloud.com**
-

@@ -1,6 +1,6 @@
-# Fluya (formerly MyCycle) Support
+# MyCycle Support
 
-Need help with Fluya (formerly MyCycle) or want to share feedback?
+Need help with MyCycle or want to share feedback?
 
 We're happy to hear from you.
 
@@ -8,10 +8,10 @@ We're happy to hear from you.
 
 Email: bingoappsbingo@icloud.com
 
-When contacting us about an issue, please include a brief description of what happened and, if possible, your iOS version.
+When contacting us about an issue, please include a brief description of what happened and, if possible, your device and app version.
 
 ## Privacy
 
-Fluya is designed with privacy in mind.
+MyCycle is designed with privacy in mind.
 
-For information about how Fluya handles data, please see our [Privacy Policy](privacy.md).
+For information about how MyCycle handles data, please see our [Privacy Policy](privacy.md).
